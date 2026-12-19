@@ -4,6 +4,33 @@ import "./Work.css";
 const Work = () => {
   const exp = [
     {
+      year: "2026",
+      project: "E-commerce Order and Inventory API",
+      role: "Backend — Go, PostgreSQL, pgx, JWT",
+      info: "Order and inventory API with transactional checkout. A retried request cannot double-decrement stock: idempotency is handled with an advisory lock plus a persisted idempotency record, a database CHECK constraint blocks the broken path, and a concurrency test asserts a 409 conflict on the last-unit race. Covered by table-driven tests and integration tests against a real PostgreSQL instance, verified with go test -race.",
+      link: "https://github.com/rambey-coder/e_comerce",
+    },
+    {
+      year: "2026",
+      project: "Library Management API",
+      role: "Backend — Go, PostgreSQL, JWT",
+      info: "REST API for lending operations with JWT authentication and role-based access control, PostgreSQL persistence and transactional state transitions across books, members and loans.",
+      link: "https://github.com/rambey-coder/library_api",
+    },
+    {
+      year: "2026",
+      project: "Call Stats",
+      role: "Algorithms — C++",
+      info: "Command-line tool that reads call records and reports the top three distinct scores, the average score and the most frequent non-zero error code in a single O(n) pass, with the time and space complexity written out beside the implementation.",
+      link: "https://github.com/rambey-coder/callstats",
+    },
+    {
+      year: "2025",
+      project: "QuantCore AI",
+      role: "Multi-role education and trading simulator",
+      info: "A multi-role platform (Admin, School, Teacher, Student) with curriculum management, video and PDF course delivery and student progress tracking, plus a trading simulator on live market data where learners buy and sell practice stocks, read OHLC candlestick charts and track portfolios priced in real time.",
+    },
+    {
       year: "2022-2023",
       project: "Finosell",
       role: "Contract Front-End Developer",

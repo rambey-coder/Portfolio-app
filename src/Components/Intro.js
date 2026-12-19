@@ -15,25 +15,28 @@ const Intro = () => {
         <div className="block-flex">
           <p>Hi, my name is</p>
           <h2>Bello Ramadan.</h2>
-          {/* <h1>I build things for the web.</h1> */}
-          <h3>FRONT END & MOBILE DEVELOPER.</h3>
-          {/* <p>
-            Cross-platform Software Engineer with 3+ years of experience
-            building and scaling web and mobile applications using React, React
-            Native, Flutter, and TypeScript. Proven track record of owning
-            features end-to-end, structuring modular and reusable codebases, and
-            delivering production-ready integrations including authentication,
-            maps, payments, real-time communication, and data visualization.
-            Trusted collaborator with leadership, experienced in code reviews,
-            PR management, and working independently across multiple projects.
-          </p> */}
+          <h3>SOFTWARE ENGINEER — BACKEND & SYSTEMS.</h3>
+          <p>
+            I build production web and mobile applications, and I work on the
+            layer underneath them. Four years of shipping React, TypeScript,
+            React Native and Flutter on live products, now paired with Go and
+            PostgreSQL backend engineering: transactional correctness, explicit
+            concurrency control and tests that prove the behaviour. I solve data
+            structures and algorithms problems in C++, and I study computer
+            architecture, operating systems and databases alongside my Computer
+            Science degree.
+          </p>
+
+          <a className="button" href="/cv.pdf" target="_blank" rel="noreferrer">
+            View CV
+          </a>
 
           <a
             className="button"
-            href="https://drive.google.com/file/d/12gjlvCFLNFDhXpEITbKra2N9YajScv_R/view?usp=sharing"
+            href="https://github.com/rambey-coder"
             target="_blank"
             rel="noreferrer">
-            View CV
+            GitHub
           </a>
         </div>
 

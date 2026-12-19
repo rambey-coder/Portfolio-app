@@ -12,33 +12,33 @@ const About = () => {
         <div className="general-card">
           <div className="card1">
             <p>
-              Cross-platform Software Engineer with 3+ years of experience
-              building scalable web and mobile applications using React, React
-              Native, Flutter, and TypeScript. I specialize in crafting
-              performant, accessible, and user-centric experiences at the
-              intersection of design and engineering.
+              Software engineer with four years of professional experience
+              building and shipping production web and mobile applications in
+              React, TypeScript, React Native and Flutter. Most recently a core
+              front-end contributor to a live telemedicine platform, working
+              across patient, doctor, lab and hospital roles.
             </p>
             <p>
-              I’ve delivered production-grade solutions across fintech,
-              agriculture, AI-powered transcription, and payroll systems,
-              working on both freelance and product teams. My experience
-              includes building secure financial tools, AI-driven applications
-              leveraging OpenAI and Plaid APIs, real-time voice solutions using
-              the RingCentral Call SDK, crypto wallet integrations, and
-              automated payroll platforms.
+              I am deliberately moving down the stack into backend and systems
+              engineering, and that work is Go and PostgreSQL: REST API design,
+              schema modelling, transactions, row-level locking, idempotency and
+              authentication. My APIs are backed by table-driven unit tests,
+              integration tests against a real PostgreSQL instance and
+              concurrency tests run under the race detector, because correctness
+              is the part of backend work that actually matters.
             </p>
             <p>
-              I’m known for owning features end-to-end, writing modular and
-              reusable code, and delivering reliable integrations such as
-              authentication, maps, payments, real-time communication, and data
-              visualization. I work comfortably both independently and in
-              collaboration with leadership, contributing through code reviews,
-              PR management, and architectural decisions.
+              Alongside my degree I solve data structures and algorithms
+              problems in C++, reasoning about time and space complexity instead
+              of memorising solutions, and I study computer architecture,
+              operating systems and databases so I understand how the systems I
+              write behave underneath the abstraction.
             </p>
             <p>
-              Outside of active projects, I continuously refine my skills to
-              grow into a top-class engineer across both web and mobile
-              ecosystems.
+              I use AI tooling as an execution accelerator for scaffolding,
+              boilerplate, test generation and refactoring, and I hold one rule:
+              generated code is a draft, never a decision. Everything I ship has
+              been read, tested and usually rewritten first.
             </p>
           </div>
         </div>
